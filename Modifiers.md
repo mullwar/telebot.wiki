@@ -11,3 +11,8 @@ bot.mod('message', data => {
 ```
 
 This code adds emoji to every `text` message.
+
+## TeleBot modifiers:
+
+- **message** - process every message (including `InlineQuery`, `ChosenInlineResult` and `CallbackQuery`)
+- **update** - process update data (bunch of messages)

@@ -17,7 +17,7 @@ bot.on('text', msg => {
   let fromId = msg.from.id;
   let messageId = msg.message_id;
   let firstName = msg.from.first_name;
-  return bot.sendMessage(fromId, `Welcome, ${ firstName }! `, { reply: messageId });
+  return bot.sendMessage(fromId, `Welcome, ${ firstName }!`, { reply: messageId });
 });
 
 bot.connect();

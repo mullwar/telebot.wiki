@@ -11,3 +11,5 @@ git clone https://github.com/kosmodrey/telebot.git
 cd telebot
 npm install
 ```
+
+**Read next:** [Usage](https://github.com/kosmodrey/telebot/wiki/Usage)

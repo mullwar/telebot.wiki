@@ -16,3 +16,7 @@ This code adds emoji to every `text` message.
 
 - **message** - process every message (including `InlineQuery`, `ChosenInlineResult` and `CallbackQuery`)
 - **update** - process update data (bunch of messages)
+
+---
+
+**Read next:** [Modules](https://github.com/kosmodrey/telebot/wiki/Modules)

@@ -52,3 +52,7 @@ bot.on(['/start', '/help', 'sticker'], msg => {
 - **venue** – venue data
 
 *Read more about Telegram Bot API response types: https://core.telegram.org/bots/api#available-types*
+
+---
+
+**Read next:** [Modifiers](https://github.com/kosmodrey/telebot/wiki/Modifiers)

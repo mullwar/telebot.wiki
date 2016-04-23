@@ -1,0 +1,13 @@
+You can add modifier to process data, before passing to event.
+
+```
+bot.mod('message', data => {
+  let msg = data.msg;
+  if (msg.text) {
+    msg.text = '📢 ' + msg.text;
+  }
+  return data;
+});
+```
+
+This code adds emoji to every `text` message.

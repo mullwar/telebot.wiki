@@ -26,3 +26,7 @@ bot.connect();
 This code will send a "welcome" to every users `text` type message as a reply.
 
 ***[See more examples!](https://github.com/kosmodrey/telebot/tree/dev/examples)***
+
+---
+
+**Read next:** [Events](https://github.com/kosmodrey/telebot/wiki/Events)

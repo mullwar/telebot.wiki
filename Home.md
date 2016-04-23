@@ -1,6 +1,6 @@
 Easy way to write Telegram bots.
 
-Read about:
+## Sections
 
 - [Installation](https://github.com/kosmodrey/telebot/wiki/Installation)
 - [Usage](https://github.com/kosmodrey/telebot/wiki/Usage)

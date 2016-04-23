@@ -25,7 +25,6 @@ bot.on(['/start', '/help', 'sticker'], msg => {
 - **inlineQuery** - on inline query
 - **inlineChoice** - on inline choice result
 - **callbackQuery** - on button callback
-
 - **connect** – bot connected
 - **disconnect** – bot disconnected
 - **reconnecting** – bot reconnecting

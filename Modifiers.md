@@ -1,11 +1,9 @@
 You can add modifier to process data, before passing to event.
 
 ```
-bot.mod('message', data => {
+bot.mod('text', data => {
   let msg = data.msg;
-  if (msg.text) {
-    msg.text = '📢 ' + msg.text;
-  }
+  msg.text = `📢 ${ msg.text }`;
   return data;
 });
 ```
@@ -14,8 +12,10 @@ This code adds emoji to every `text` message.
 
 ## TeleBot modifiers:
 
-- **message** - process every message (including `InlineQuery`, `ChosenInlineResult` and `CallbackQuery`)
-- **update** - process update data (bunch of messages)
+- **updateList** - list of updates in one request
+- **update** - every update
+- **message** - process any type of message
+- **\<type\>** - specific type of message (*text, voice, document, photo, sticker, video, contact, location* or *venue*)
 
 ---
 

@@ -1,6 +1,6 @@
 You can add modifier to process data, before passing to event.
 
-```
+```js
 bot.mod('text', data => {
   let msg = data.msg;
   msg.text = `📢 ${ msg.text }`;

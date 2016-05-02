@@ -3,9 +3,8 @@ Use ```bot.on(<event>, <function>)``` to handle all possible TeleBot events.
 To catch a command with arguments, just add a slash:
 
 ```js
-bot.on('/hello', function(msg) {
-  let firstName = this.cmd[1] || 'Anonymous';
-  let lastName = this.cmd[2] || 'Unknown';
+bot.on('/hello', msg => {
+  let [cmdName, firstName, lastName] = msg.text.split(' ');
   return bot.sendMessage(msg.from.id, `Hello, ${ firstName } ${ lastName }!`);
 });
 ```
